@@ -8,6 +8,8 @@ The network connects three company locations — Budapest, Debrecen, and Szolnok
 
 The project focuses on implementing essential enterprise networking technologies, configuring network infrastructure, and ensuring secure and reliable communication across all sites.
 
+![Topology and tasks](NetConf.jpg)
+
 ## Technologies and Skills Practiced
 
 - **Basic Device Configuration and Security** – Hostnames, passwords, local user accounts, banners, and secure device access.
